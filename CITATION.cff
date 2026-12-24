@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Scintillator Properties and NIST XCOM Gamma-Ray Attenuation Reference Dataset"
+message: "If you use this dataset in research, teaching, or preliminary radiation detector design, please cite it using this metadata."
+type: dataset
+authors:
+  - name: "ATR Crystal (Anterui (Hangzhou) Optoelectronic Technology Co., Ltd.)"
+    website: "https://atrscintillator.com/"
+repository-code: "https://github.com/atr-crystal/scintillator-properties-dataset"
+url: "https://atrscintillator.com/scintillator-properties-table/"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords:
+  - scintillator
+  - scintillation-crystals
+  - gamma-ray-attenuation
+  - nist-xcom
+  - radiation-detection
+  - nai-tl
+  - lyso
+  - gagg
+  - plastic-scintillator
